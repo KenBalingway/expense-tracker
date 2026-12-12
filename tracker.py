@@ -153,7 +153,7 @@ def main():
         elif choice == "3":
             show_total(expenses, tax_percent, budget)
         elif choice == "4":
-            print_footer(name)
+            print_footer(nam)
         else:
             print("  Please choose 1, 2, 3 or 4.")
 
